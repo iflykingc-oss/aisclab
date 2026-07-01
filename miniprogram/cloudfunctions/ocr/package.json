@@ -1,0 +1,13 @@
+{
+  "name": "ocr",
+  "version": "1.0.0",
+  "description": "AI 素材管家 - OCR 识别云函数（DashScope Qwen Vision）",
+  "main": "index.js",
+  "engines": {
+    "node": ">=16"
+  },
+  "dependencies": {
+    "wx-server-sdk": "~2.6.3"
+  },
+  "license": "ISC"
+}

@@ -1,0 +1,10 @@
+{
+  "name": "image-service",
+  "version": "1.0.0",
+  "description": "CloudBase image processing service — 3-tier thumbnails using Jimp",
+  "main": "index.js",
+  "dependencies": {
+    "jimp": "^0.22.10",
+    "wx-server-sdk": "~2.6.3"
+  }
+}

@@ -1,0 +1,19 @@
+<template>
+  <div class="error-page">
+    <el-result icon="error" title="500" sub-title="抱歉，服务器遇到了意外情况，无法完成您的请求">
+      <template #extra>
+        <el-button type="primary" @click="$router.push('/')">返回首页</el-button>
+        <el-button @click="$router.back()">返回上一页</el-button>
+      </template>
+    </el-result>
+  </div>
+</template>
+
+<style scoped>
+.error-page {
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+</style>

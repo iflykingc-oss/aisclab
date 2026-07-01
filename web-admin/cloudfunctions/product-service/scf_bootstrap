@@ -1,0 +1,36 @@
+﻿#!/usr/bin/env node
+"use strict";
+const http = require("http");
+const url = require("url");
+const handler = require("./index");
+
+const server = http.createServer(async (req, res) => {
+  const parsedUrl = url.parse(req.url, true);
+  let body = "";
+  req.on("data", (chunk) => { body += chunk; });
+  req.on("end", async () => {
+    let parsedBody = {};
+    if (body) {
+      try { parsedBody = JSON.parse(body); } catch (_) { parsedBody = { raw: body }; }
+    }
+    const event = {
+      ...parsedBody,
+      queryString: parsedUrl.query,
+      path: parsedUrl.pathname,
+      method: req.method,
+      headers: req.headers,
+    };
+    try {
+      const result = await handler.main(event, {});
+      res.writeHead(200, { "Content-Type": "application/json; charset=utf-8" });
+      res.end(JSON.stringify(result));
+    } catch (err) {
+      res.writeHead(500, { "Content-Type": "application/json" });
+      res.end(JSON.stringify({ code: 500, message: err.message || "Internal Server Error" }));
+    }
+  });
+});
+const PORT = process.env.PORT || 9000;
+server.listen(PORT, () => {
+  console.log(`[scf_bootstrap] HTTP server listening on port ${PORT}`);
+});

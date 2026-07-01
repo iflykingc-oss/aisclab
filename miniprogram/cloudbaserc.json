@@ -1,0 +1,47 @@
+{
+    "envId": "cloudbase-8gq37b77786d5313",
+    "region": "ap-shanghai",
+    "functionRoot": "cloudfunctions",
+    "functions": [
+        {
+            "name": "product-service",
+            "timeout": 10,
+            "memorySize": 256,
+            "runtime": "Nodejs18.15",
+            "handler": "index.main",
+            "installDependency": true
+        },
+        {
+            "name": "ai-service",
+            "timeout": 30,
+            "memorySize": 512,
+            "runtime": "Nodejs18.15",
+            "handler": "index.main",
+            "installDependency": true
+        },
+        {
+            "name": "auth-service",
+            "timeout": 10,
+            "memorySize": 256,
+            "runtime": "Nodejs18.15",
+            "handler": "index.main",
+            "installDependency": true
+        },
+        {
+            "name": "notification-service",
+            "timeout": 10,
+            "memorySize": 256,
+            "runtime": "Nodejs18.15",
+            "handler": "index.main",
+            "installDependency": true
+        },
+        {
+            "name": "python-ocr",
+            "timeout": 30,
+            "memorySize": 256,
+            "runtime": "Python3.11",
+            "handler": "index.main",
+            "installDependency": false
+        }
+    ]
+}

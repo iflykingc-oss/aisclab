@@ -1,0 +1,74 @@
+{
+  "collections": [
+    {
+      "name": "materials",
+      "description": "AI素材管家 — 商品素材主集合",
+      "fields": {
+        "_id":           { "type": "string",  "description": "CloudBase 自动生成 ID" },
+        "name":          { "type": "string",  "required": true, "description": "商品名称" },
+        "price":         { "type": "number",  "default": 0, "description": "价格（无货币符号）" },
+        "tags":          { "type": "array",   "items": "string", "default": [], "description": "标签数组" },
+        "custom_fields": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "properties": {
+              "key":   { "type": "string" },
+              "value": { "type": "string" }
+            }
+          },
+          "default": [],
+          "description": "自定义扩展字段"
+        },
+        "image_url":     { "type": "string",  "default": "", "description": "图片地址（云存储 fileID 或 HTTPS URL）" },
+        "status":        {
+          "type": "string",
+          "enum": ["pending", "active", "archived"],
+          "default": "pending",
+          "description": "素材状态：pending=待上架 active=在售 archived=已停售"
+        },
+        "relations":     {
+          "type": "object",
+          "properties": {
+            "pairing":     { "type": "array", "items": "string", "description": "搭配商品名" },
+            "substitutes": { "type": "array", "items": "string", "description": "替代商品名" },
+            "recipes":     { "type": "array", "items": "string", "description": "菜谱/用途" }
+          },
+          "default": { "pairing": [], "substitutes": [], "recipes": [] },
+          "description": "商品关联关系（图谱）"
+        },
+        "createdAt":     { "type": "number",  "description": "创建时间戳 (Date.now())" },
+        "updatedAt":     { "type": "number",  "description": "最后更新时间戳" }
+      },
+      "indexes": [
+        { "name": "idx_status",    "fields": [{ "field": "status",    "order": "asc" }] },
+        { "name": "idx_createdAt", "fields": [{ "field": "createdAt", "order": "desc" }] }
+      ],
+      "permission": {
+        "read":   "auth.openid != null",
+        "write":  "auth.openid != null",
+        "delete": "auth.openid != null"
+      }
+    },
+    {
+      "name": "settings",
+      "description": "用户设置集合（店铺名称、API Key 等）",
+      "fields": {
+        "_id":          { "type": "string" },
+        "openid":       { "type": "string",  "description": "用户 openid" },
+        "shop_name":    { "type": "string",  "default": "" },
+        "contact_info": { "type": "string",  "default": "" },
+        "dashscope_key":{ "type": "string",  "default": "", "description": "DashScope API Key（加密存储建议）" },
+        "updatedAt":    { "type": "number" }
+      },
+      "indexes": [
+        { "name": "idx_openid", "fields": [{ "field": "openid", "order": "asc" }], "unique": true }
+      ],
+      "permission": {
+        "read":   "doc.openid == auth.openid",
+        "write":  "doc.openid == auth.openid",
+        "delete": "doc.openid == auth.openid"
+      }
+    }
+  ]
+}

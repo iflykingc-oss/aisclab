@@ -1,0 +1,9 @@
+{
+  "name": "ai-advice",
+  "version": "1.0.0",
+  "description": "AI经营建议",
+  "main": "index.js",
+  "dependencies": {
+    "wx-server-sdk": "~2.6.3"
+  }
+}

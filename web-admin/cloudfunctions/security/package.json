@@ -1,0 +1,10 @@
+{
+  "name": "security",
+  "version": "1.0.0",
+  "description": "Account security cloud function",
+  "main": "index.js",
+  "dependencies": {
+    "@cloudbase/node-sdk": "^2.6.5",
+    "bcryptjs": "^2.4.3"
+  }
+}

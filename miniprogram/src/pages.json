@@ -1,0 +1,59 @@
+{
+  "easycom": {
+    "autoscan": true,
+    "custom": {
+      "^u-(.*)": "uview-plus/components/u-$1/u-$1.vue"
+    }
+  },
+  "pages": [
+    {"path": "pages/login/login", "style": {"navigationBarTitleText": "登录", "navigationStyle": "custom"}},
+    {"path": "pages/index/index", "style": {"navigationBarTitleText": "首页", "enablePullDownRefresh": true, "backgroundTextStyle": "dark"}},
+    {"path": "pages/kanban/index", "style": {"navigationBarTitleText": "看板", "enablePullDownRefresh": true, "backgroundTextStyle": "dark"}},
+    {"path": "pages/poster/index", "style": {"navigationBarTitleText": "海报"}},
+    {"path": "pages/verify/index", "style": {"navigationBarTitleText": "验证"}},
+    {"path": "pages/publish-resource/index", "style": {"navigationBarTitleText": "发布资源"}},
+    {"path": "pages/copywriting/index", "style": {"navigationBarTitleText": "文案助手"}},
+    {"path": "pages/settings/settings", "style": {"navigationBarTitleText": "设置"}},
+    {"path": "pages/batch-capture/index", "style": {"navigationBarTitleText": "批量拍照记账"}},
+    {"path": "pages/library/index", "style": {"navigationBarTitleText": "素材库", "enablePullDownRefresh": true, "backgroundTextStyle": "dark"}},
+    {"path": "pages/dashboard/index", "style": {"navigationBarTitleText": "数据看板"}},
+    {"path": "pages/nine-grid/index", "style": {"navigationBarTitleText": "九宫格"}},
+    {"path": "pages/poster/nine-grid", "style": {"navigationBarTitleText": "九宫格海报"}},
+    {"path": "pages/quote-sheet/index", "style": {"navigationBarTitleText": "报价单"}},
+    {"path": "pages/audit/index", "style": {"navigationBarTitleText": "审核中心"}},
+    {"path": "pages/notifications/index", "style": {"navigationBarTitleText": "通知管理"}},
+    {"path": "pages/llm-assistant/index", "style": {"navigationBarTitleText": "AI 经营助手", "navigationStyle": "custom"}},
+    {"path": "pages/plan-info/index", "style": {"navigationBarTitleText": "我的套餐"}},
+    {"path": "pages/employee-quota/index", "style": {"navigationBarTitleText": "员工配额管理"}},
+    {"path": "pages/dashboard-table/index", "style": {"navigationBarTitleText": "Data Table"}},
+    {"path": "pages/photo-recognition/index", "style": {"navigationBarTitleText": "AI 拍照识图"}},
+    {"path": "pages/compliance-check/index", "style": {"navigationBarTitleText": "AI 合规检测"}},
+    {"path": "pages/training/index", "style": {"navigationBarTitleText": "AI 员工培训"}},
+    {"path": "pages/market/index", "style": {"navigationBarTitleText": "素材市场"}},
+    {"path": "pages/cross-store-share/index", "style": {"navigationBarTitleText": "跨店共享"}},
+    {"path": "pages/share-market/index", "style": {"navigationBarTitleText": "素材市场分享"}},
+    {"path": "pages/knowledge/index", "style": {"navigationBarTitleText": "知识库"}},
+    {"path": "pages/practice/index", "style": {"navigationBarTitleText": "AI 陪练"}},
+    {"path": "pages/report/index", "style": {"navigationBarTitleText": "数据报表"}}
+  ],
+  "globalStyle": {
+    "navigationBarTextStyle": "black",
+    "navigationBarTitleText": "AI素材管理",
+    "navigationBarBackgroundColor": "#F8F8F8",
+    "backgroundColor": "#F8F8F8",
+    "backgroundTextStyle": "dark"
+  },
+  "tabBar": {
+    "color": "#999999",
+    "selectedColor": "#1677ff",
+    "borderStyle": "black",
+    "backgroundColor": "#ffffff",
+    "custom": true,
+    "list": [
+      {"pagePath": "pages/index/index", "text": "首页", "iconPath": "static/tab-home.png", "selectedIconPath": "static/tab-home-active.png"},
+      {"pagePath": "pages/kanban/index", "text": "看板", "iconPath": "static/tab-kanban.png", "selectedIconPath": "static/tab-kanban-active.png"},
+      {"pagePath": "pages/library/index", "text": "素材库", "iconPath": "static/tab-library.png", "selectedIconPath": "static/tab-library-active.png"},
+      {"pagePath": "pages/poster/index", "text": "海报", "iconPath": "static/tab-poster.png", "selectedIconPath": "static/tab-poster-active.png"}
+    ]
+  }
+}

@@ -1,0 +1,129 @@
+{
+  "envId": "cloudbase-8gq37b77786d5313",
+  "$schema": "https://framework-1258016615.tcloudbaseapp.com/schema/latest.json",
+  "functionRoot": "cloudfunctions",
+  "functions": [
+    {
+      "name": "auth-service",
+      "handler": "index.main",
+      "runtime": "Nodejs18.15",
+      "timeout": 20,
+      "memorySize": 256,
+      "installDependency": true,
+      "entry": "scf_bootstrap"
+    },
+    {
+      "name": "material-service",
+      "handler": "index.main",
+      "runtime": "Nodejs18.15",
+      "timeout": 20,
+      "memorySize": 256,
+      "installDependency": true,
+      "entry": "scf_bootstrap"
+    },
+    {
+      "name": "ai-service",
+      "handler": "index.main",
+      "runtime": "Nodejs18.15",
+      "timeout": 30,
+      "memorySize": 512,
+      "installDependency": true,
+      "entry": "scf_bootstrap"
+    },
+    {
+      "name": "review-service",
+      "handler": "index.main",
+      "runtime": "Nodejs18.15",
+      "timeout": 20,
+      "memorySize": 256,
+      "installDependency": true,
+      "entry": "scf_bootstrap"
+    },
+    {
+      "name": "analytics-service",
+      "handler": "index.main",
+      "runtime": "Nodejs18.15",
+      "timeout": 20,
+      "memorySize": 256,
+      "installDependency": true,
+      "entry": "scf_bootstrap"
+    },
+    {
+      "name": "notification-service",
+      "handler": "index.main",
+      "runtime": "Nodejs18.15",
+      "timeout": 20,
+      "memorySize": 256,
+      "installDependency": true,
+      "entry": "scf_bootstrap"
+    },
+    {
+      "name": "init-collections",
+      "handler": "index.main",
+      "runtime": "Nodejs18.15",
+      "timeout": 20,
+      "memorySize": 256,
+      "installDependency": true,
+      "entry": "scf_bootstrap"
+    },
+    {
+      "name": "kb-service",
+      "handler": "index.main",
+      "runtime": "Nodejs18.15",
+      "timeout": 60,
+      "memorySize": 512,
+      "installDependency": true,
+      "entry": "scf_bootstrap"
+    },
+    {
+      "name": "workflow-service",
+      "handler": "index.main",
+      "runtime": "Nodejs18.15",
+      "timeout": 30,
+      "memorySize": 256,
+      "installDependency": true,
+      "entry": "scf_bootstrap"
+    },
+    {
+      "name": "report-service",
+      "handler": "index.main",
+      "runtime": "Nodejs18.15",
+      "timeout": 30,
+      "memorySize": 256,
+      "installDependency": true,
+      "entry": "scf_bootstrap"
+    },
+    {
+      "name": "sys-config",
+      "handler": "index.main",
+      "runtime": "Nodejs18.15",
+      "timeout": 20,
+      "memorySize": 256,
+      "installDependency": true,
+      "entry": "scf_bootstrap"
+    },
+    {
+      "name": "order-service",
+      "handler": "index.main",
+      "runtime": "Nodejs18.15",
+      "timeout": 30,
+      "memorySize": 256,
+      "installDependency": true,
+      "entry": "scf_bootstrap"
+    }
+  ],
+  "hosting": {
+    "source": "dist",
+    "headers": [
+      {
+        "source": "**",
+        "headers": [
+          {
+            "key": "Content-Security-Policy",
+            "value": "default-src 'self'; script-src 'self' 'unsafe-eval' 'unsafe-inline' https://*.tcloudbaseapp.com https://*.qq.com; style-src 'self' 'unsafe-inline' https://*.tcloudbaseapp.com; img-src 'self' data: blob: https://*.tcloudbaseapp.com https://*.qq.com; connect-src 'self' https://*.tcloudbaseapp.com https://*.api.tcloudbase.com wss://*.tcloudbase.com; font-src 'self' data: https://*.tcloudbaseapp.com;"
+          }
+        ]
+      }
+    ]
+  }
+}

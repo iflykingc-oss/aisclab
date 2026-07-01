@@ -1,0 +1,15 @@
+{
+  "name": "auth-service",
+  "version": "1.0.0",
+  "description": "AI 素材管家 - 账号密码登录鉴权云函数",
+  "main": "index.js",
+  "engines": {
+    "node": ">=16"
+  },
+  "dependencies": {
+    "@cloudbase/node-sdk": "^2.9.1",
+    "bcryptjs": "^2.4.3"
+  },
+  "author": "",
+  "license": "ISC"
+}

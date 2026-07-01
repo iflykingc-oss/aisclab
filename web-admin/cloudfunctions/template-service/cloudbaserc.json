@@ -1,0 +1,11 @@
+{
+  "envId": "cloudbase-8gq37b77786d5313",
+  "functionRoot": "./",
+  "functions": [{
+    "name": "template-service",
+    "timeout": 20,
+    "runtime": "Nodejs10.15",
+    "memorySize": 128,
+    "handler": "index.main"
+  }]
+}

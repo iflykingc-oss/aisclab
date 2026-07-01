@@ -1,0 +1,38 @@
+import { RouteRecordRaw } from "vue-router";
+
+const Layout = () => import("@/layout/index.vue");
+
+const routes: RouteRecordRaw[] = [
+  {
+    path: "/welcome",
+    name: "Welcome",
+    component: Layout,
+    meta: { title: "数据看板", icon: "ep:monitor", rank: 1 }
+  },
+  {
+    path: "/material",
+    name: "Material",
+    component: Layout,
+    meta: { title: "素材管理", icon: "ep:folder", rank: 2 }
+  },
+  {
+    path: "/ai-usage",
+    name: "Order",
+    component: Layout,
+    meta: { title: "AI 流水", icon: "ep:document", rank: 3 }
+  },
+  {
+    path: "/ai",
+    name: "Ai",
+    component: Layout,
+    meta: { title: "AI 配置", icon: "ep:cpu", rank: 4 }
+  },
+  {
+    path: "/system",
+    name: "System",
+    component: Layout,
+    meta: { title: "系统设置", icon: "ep:setting", rank: 5 }
+  }
+];
+
+export default routes;

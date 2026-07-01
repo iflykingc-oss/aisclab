@@ -1,0 +1,40 @@
+# ===== Dependencies =====
+node_modules/
+.pnpm-store/
+
+# ===== Build output =====
+dist/
+build/
+*.log
+
+# ===== IDE & Environment =====
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# ===== OS files =====
+.DS_Store
+Thumbs.db
+
+# ===== Env files (keep .env.example, ignore .env with secrets) =====
+.env.local
+.env.*.local
+
+# ===== CloudBase node_modules =====
+cloudfunctions/**/node_modules/
+cloudbase/**/node_modules/
+
+# ===== Test artifacts =====
+playwright-report/
+test-results/
+tests/screenshots/
+
+# ===== Temp/script files =====
+*.bat
+*.ps1
+unpackage/
+
+# ===== Large binary models =====
+*.onnx
+*.pt

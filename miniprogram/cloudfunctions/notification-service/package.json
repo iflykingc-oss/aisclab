@@ -1,0 +1,8 @@
+{ 
+  "name": "notification-service", 
+  "version": "1.0.0", 
+  "description": "AI素材管家 - 微信订阅消息通知服务", 
+  "main": "index.js", 
+  "engines": { "node": ">=16" }, 
+  "dependencies": { "wx-server-sdk": "~2.6.3" } 
+} 
